@@ -1036,9 +1036,11 @@ export const portfolioData: PortfolioData = {
   biography: {
     title: "Uma trajetória construída na ilha de edição",
     paragraphs: [
-      'Trabalho com edição desde 1998, quando fiz minha primeira assistência ao lado do mestre João Paulo de Carvalho — nosso eterno "Fofinho" — no especial Prenda Minha, de Caetano Veloso. Foi com ele, trabalhando em projetos como os trailers de Orfeu e Bossa Nova e o documentário Niemeyer (Vídeo Filmes), que aprendi a delícia da nossa profissão: o entendimento de que o carinho, o respeito e o amor pelo material andam juntos na criação da história que vamos contar.',
-      "Mais de duas décadas depois, em 2024, tive a alegria de reencontrar essa parceria editando os vídeos dos telões da histórica turnê Caetano & Bethânia. Ao longo dessa trajetória, consolidei uma carreira versátil como Editora Sênior na TV Globo (passando pelo Big Brother Brasil, Fantástico, The Voice Kids, Caldeirão, Encontro e pelo escritório da Globo Internacional em Nova York), montadora de longas-metragens para cinema (Marietta Baderna, Bonitinha, Mas Ordinária, Xuxa, Didi e Irmãos de Fé) e editora de séries e realities para plataformas como Amazon Prime Video (Caravana das Drags) e HBO Max (7 Chances Para...).",
-      "Graduada em Cinema e operando em Avid Media Composer e Adobe Premiere, atuo hoje em projetos presenciais, híbridos ou remotos para produções em todo o Brasil e no exterior, contando também com estrutura de ilha de edição própria no Jardim Botânico (RJ) através da Aquarela Multimídia.",
+      'Trabalho com edição de imagens desde 1998, quando tive minha primeira experiência como assistente do mestre João Paulo de Carvalho — nosso eterno "Fofinho" — no especial Prenda Minha, de Caetano Veloso. Foi com ele, em projetos como os trailers de Orfeu e Bossa Nova, documentário Niemeyer, entre tantos outros, que entendi a delicadeza da nossa profissão, onde precisamos compreender que o tempo, o ritmo, e o respeito, andam juntos na criação da história que vamos contar…',
+      "Mais de duas décadas depois, em 2024, tive a alegria de reencontrar Caetano Veloso, editando vídeos dos telões da histórica turnê Caetano & Bethânia. Ao longo de minha trajetória, construí uma carreira sólida e versátil, atuando como Editora Sênior na TV Globo, onde participei de programas como Big Brother Brasil, The Voice Kids, Caldeirão, Encontro e Fantástico, além de integrar a equipe do escritório da Globo Internacional em Nova York.",
+      'Em 2023, durante a montagem do Documentário "Sem Bloqueio" na etapa Tóquio/Japão, acompanhei a equipe de filmagem pela urgência da entrega do episódio para TV, participando do set de filmagens, além da montagem in loco.',
+      "Minha experiência também inclui longas-metragens como Marietta Baderna, Bonitinha, Mas Ordinária, Xuxa e o Tesouro da Cidade Perdida, Didi Quer ser Criança, Irmãos de Fé, além da edição de séries e realities para plataformas de streaming, como Amazon Prime, Disney+, Discovery+ e HBO Max.",
+      "Graduada em Cinema, com estrutura própria de ilha de edição no Jardim Botânico, no Rio de Janeiro, por meio da Aquarela Multimídia. Trabalho com Avid Media Composer e Adobe Premiere, em projetos presenciais, híbridos ou remotos, para produtoras e clientes no Brasil e no exterior.",
     ],
     // Ferramentas e formação: vieram da linha de tags que estava no hero, onde
     // competiam com os botões. Os mesmos fatos já aparecem em prosa no parágrafo acima.
@@ -1050,7 +1052,7 @@ export const portfolioData: PortfolioData = {
     ],
     // Trecho retirado literalmente do primeiro parágrafo.
     pullQuote:
-      "o carinho, o respeito e o amor pelo material andam juntos na criação da história que vamos contar.",
+      "o tempo, o ritmo, e o respeito, andam juntos na criação da história que vamos contar…",
     portrait: {
       src: "/images/foto-real-leli.jpg",
       alt: "Leli Figueiredo",
