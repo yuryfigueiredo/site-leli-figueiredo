@@ -17,7 +17,7 @@ jobs:
       - name: Submit recent URLs to IndexNow
         uses: bojieyang/indexnow-action@v3
         with:
-          sitemap-location: 'https://site-leli-figueiredo.vercel.app/sitemap.xml'
+          sitemap-location: 'https://www.lelifigueiredo.com.br/sitemap.xml'
           key: ${{ secrets.INDEXNOW_KEY }}
           since: 1
           since-unit: day
